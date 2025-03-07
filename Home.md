@@ -28,8 +28,8 @@ Vanilla Tweaks:
 * XP Bottling
 
 ### Settings:
-Difficulty hard
-Firetick on
-Raids off
-Patrols off
-Insomnia (phantoms) off
+* Difficulty hard
+* Firetick on
+* Raids off
+* Patrols off
+* Insomnia (phantoms) off
