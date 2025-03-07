@@ -1,8 +1,8 @@
 # Kiwi Caves Minecraft World - currently in season 3
 Minecraft 1.20.1, fabric loader
 
-Dynamic Map: http://www.kikiwiwi.net/?worldname=world&mapname=flat
-Rail Map: http://www.kikiwiwi.net:3876
+[Dynamic Map](http://www.kikiwiwi.net/?worldname=world&mapname=flat)  
+[Rail Map](http://www.kikiwiwi.net:3876)  
 
 ### Required Client Mods:
 * [Fabric-api-0.92.2+1.20.1](https://modrinth.com/mod/fabric-api)
