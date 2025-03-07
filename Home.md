@@ -1,12 +1,21 @@
 # Kiwi Caves Minecraft World - currently in season 3
+Minecraft 1.20.1, fabric loader
 
 Dynamic Map: http://www.kikiwiwi.net/?worldname=world&mapname=flat
 Rail Map: http://www.kikiwiwi.net:3876
 
-### Mods:
-* fabric-api-0.92.2+1.20.1 (required on client) for minecraft (1.20.1)
-* create 0.5.1-j (required on client) for minecraft 1.20.1
-* create deco 2.0.2 (required on client) for minecraft 1.20.1
+### Required Client Mods:
+* [Fabric-api-0.92.2+1.20.1](https://modrinth.com/mod/fabric-api)
+* [Create 0.5.1-j](https://modrinth.com/mod/create-fabric)
+* [Create Deco 2.0.2](https://modrinth.com/mod/create-deco)
+* [Copycats+ 2.2.1](https://modrinth.com/mod/copycats/version/2.2.1+mc.1.20.1-fabric)
+* [Steam 'n' Rails 1.6.9](https://modrinth.com/mod/create-steam-n-rails/version/1.6.9+fabric-mc1.20.1)
+* [PowerLoader Fabric 1.5.3](https://modrinth.com/mod/create-power-loader-fabric/version/1.5.3-mc1.20.1-fabric)
+
+### Optional Client Mods (has server support):
+* [Shulker+](https://modrinth.com/mod/shulker+)
+* [JEI](https://modrinth.com/mod/jei)
+* [Journeymap](https://modrinth.com/mod/journeymap)
 
 ### Datapacks:
 * [Kiwi Caves Datapack](https://github.com/Kiwi-Caves/kiwi_caves_datapack)
