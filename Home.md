@@ -22,7 +22,7 @@ Minecraft 1.20.1, fabric loader
 * [Timber](https://modrinth.com/datapack/timber-strike)
 * [Name Formatting Station](https://modrinth.com/datapack/name-formatting-station-datapack)
 
-Vanilla Tweaks:
+[Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/):
 * Anti-Enderman Grief
 * Armored Elytra
 * Armor Statues
