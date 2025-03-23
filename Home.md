@@ -29,11 +29,13 @@ Vanilla Tweaks:
 * Custom Nether Portals
 * Custom Villager Shops
 * Homes
+* More Mob Heads
 * Multiplayer Sleep
 * Player Head Drops
 * Silence Mobs
 * Spawn
 * Tpa
+* Wandering Trades
 * XP Bottling
 
 ### Settings:
