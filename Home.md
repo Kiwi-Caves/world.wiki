@@ -38,6 +38,7 @@ Vanilla Tweaks:
 
 ### Settings:
 * Difficulty - hard
+* Render distance - 10 chunks
 * Firetick - on
 * Raids - on
 * Patrols - off
