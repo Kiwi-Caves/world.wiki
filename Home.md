@@ -39,6 +39,6 @@ Vanilla Tweaks:
 ### Settings:
 * Difficulty hard
 * Firetick on
-* Raids off
+* Raids on
 * Patrols off
 * Insomnia (phantoms) off
