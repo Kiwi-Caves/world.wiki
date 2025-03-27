@@ -43,6 +43,6 @@ Minecraft 1.20.1, fabric loader
 * Render distance - 10 chunks
 * Firetick - on
 * Raids - on
-* Patrols - off
+* Patrols - on
 * Insomnia (phantoms) - off
 * spawner contraptions can be picked up - off
