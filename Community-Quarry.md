@@ -19,9 +19,9 @@ The quarry maintains its own train to supply lava utilizing its own siding.
 
 Times to fully replenish each buffer:
 
-Cobblestone: 40min
-Gravel: 40min
-Sand: 40min
+Cobblestone: 40min  
+Gravel: 40min  
+Sand: 40min  
 Andesite: 2hr  
 Tuff: 1hr 20min  
 Clay: 2hr 40min  
