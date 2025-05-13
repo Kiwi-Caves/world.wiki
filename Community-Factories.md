@@ -13,3 +13,4 @@ Toward that, we hope that other players will use these factories, and help build
 * [[How Community Factories Load|How Community Factories Load]]
 * [[Community Lava Depot|Community Lava Depot]]
 * [[Community Quarry|Community Quarry]]
+* [[Community Smelter|Community Smelter]]
