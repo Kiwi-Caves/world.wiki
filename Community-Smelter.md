@@ -1,6 +1,6 @@
 The Community Smelter is located near (-472,-2296) and provides iron ingots, industrial iron ingots, copper ingots, zinc ingots, brass ingots, gold ingots, andesite alloy ingots, and create standard track. The Smelter sources gravel, andesite, and tuff from the Community Quarry which it processes into these materials, and will impact the availability of resources at the quarry when running.
 
-The quarry can provide up to 480 stacks (30,720) of each item. The Smelter Inspection station is mandatory to stop at in order to load the factory, all other stops are optional. Station order is:
+The smelter can provide up to 480 stacks (30,720) of each item. The Smelter Inspection station is mandatory to stop at in order to load the factory, all other stops are optional. Station order is:
 
 * Smelter Inspection (wait 15s so power plant has time to get to full power before proceeding to next stop)
 * Smelter Iron Load
