@@ -18,13 +18,13 @@ The smelter maintains its own train to supply materials using its own siding.
 
 Times to fully replenish each buffer (assuming all other vaults are full):
 
-Iron Ingots: 38hr
+Iron Ingots: 38hr  
 Industrial Iron Ingots: 38hr  
-Copper Ingots: 54hr
+Copper Ingots: 54hr  
 Zinc Ingots: 54hr  
 Brass Ingots: 27hr  
 Gold Ingots: 54hr  
-Andesite Alloy Ingots: 8hr
+Andesite Alloy Ingots: 8hr  
 Track: 8hr  
 
 From cold start, it takes approximately 5 days to fill all buffers.
