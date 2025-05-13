@@ -22,7 +22,7 @@ Iron Ingots: 38hr
 Industrial Iron Ingots: 38hr  
 Copper Ingots: 54hr
 Zinc Ingots: 54hr  
-Brass Ingots: 54hr  
+Brass Ingots: 27hr  
 Gold Ingots: 54hr  
 Andesite Alloy Ingots: 8hr
 Track: 8hr  
