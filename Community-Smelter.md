@@ -16,17 +16,17 @@ It takes about 2 minutes to load 480 stacks, or about 4.5 stacks per second. Eac
 
 The smelter maintains its own train to supply materials using its own siding.
 
-Times to fully replenish each buffer:
+Times to fully replenish each buffer (assuming all other vaults are full):
 
-Iron Ingots: 40min  
-Industrial Iron Ingots: 40min  
-Copper Ingots: 40min  
-Zinc Ingots: 2hr  
-Brass Ingots: 1hr 20min  
-Gold Ingots: 2hr 40min  
-Andesite Alloy Ingots: 10hr 40min  
-Track: 10hr 40min  
+Iron Ingots: 38hr
+Industrial Iron Ingots: 38hr  
+Copper Ingots: 54hr
+Zinc Ingots: 54hr  
+Brass Ingots: 54hr  
+Gold Ingots: 54hr  
+Andesite Alloy Ingots: 8hr
+Track: 8hr  
 
-From cold start, it takes approximately 7 days to fill all buffers.
+From cold start, it takes approximately 5 days to fill all buffers.
 
 There are player accessible barrels on the static rail cars if you wish to travel in and take a smaller quantity, and each vault has a smart chute that can be used to load a shulker in the basement. Additionally there is an overflow mechanism utilizing an automatic shulker loader that may provide a shulker of gold blocks, copper blocks, or iron blocks in the sub-basement. Please refill the shulker chest on top if it appears to be getting low.
