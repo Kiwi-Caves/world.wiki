@@ -27,7 +27,7 @@ Tuff: 1hr 20min
 Clay: 2hr 40min  
 Terracotta: 10hr 40min  
 Red Sand: 10hr 40min  
-* Need to test against new cobble generation speed
+*Need to test against new cobble generation speed
 
 From cold start, it takes approximately 29 hours to fill all buffers. If users are taking large quantities of terracotta or red sand, they're asked to schedule their trains to run no more frequently than 1 minute per stack. For clay and andesite 1 minute per 6 stacks. For everything else 1 minute per 10 stacks. This is additive. If you're taking an equal mix of everything, set a cooldown of 9 hours between trips. 
 
