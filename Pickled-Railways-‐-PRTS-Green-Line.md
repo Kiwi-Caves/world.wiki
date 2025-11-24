@@ -12,12 +12,12 @@ At a lot of stations on the line are not yet completed beyond a simple platform.
 
 ## Do the trains keep going forever?
 
-The line does have a terminus at Kouyousan-South station, where trains are put into and taken out of service from the neighboring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south of the island platform, immediately adjacent tot he parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take a really long time to get going again, in either direction.
+The line does have a terminus at Kouyousan-South station, where trains are put into and taken out of service from the neighbouring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south of the island platform, immediately adjacent tot he parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take a really long time to get going again, in either direction.
 
 
 ## Why aren't there departure boards at every station?
 
-Display boards fail to correctly display the next arrival time for Green Line trains. I'm not sure why that's the case, but they're unable to provide an estimate until a train leaves the previous station, and by then it's 1-2 minutes away at most. Thankfuly Green Line trains come every 2-4 minutes in each direction. So boards are only useful at stations where you can connect with other services.
+Display boards fail to correctly display the next arrival time for Green Line trains. I'm not sure why that's the case, but they're unable to provide an estimate until a train leaves the previous station, and by then it's 1-2 minutes away at most. Thankfully Green Line trains come every 2-4 minutes in each direction. So boards are only useful at stations where you can connect with other services.
 
 
 ## How does the depot work?
@@ -27,9 +27,9 @@ Under the depot next to Kouyousan-South is a maze of redstone circuits and machi
 * Redstone circuitry detects where trains are parked and which outgoing lines are obstructed by reading from stations and signals.
 * The last step in a train's schedule is to park at an eastern parking spot. If the western spot behind it is free, a schedule will be given to the train to park it there instead.
 * A conveyor belt system delivers schedules to parked trains. A timer based on a small train with redstone contacts triggers it at precise intervals, sending a new auto-schedule to the first available train to send it around the Inner or Outer loop.
-* By dispatching trains according to a timer independant of any externalities, accumulated delays get reset, which ensures reliable and regular service.
-* The depot also includes the fueling system, which is automatically refilled by a dedicated train parked at the industrial space under Kouyousan Castle; as well as controls to prevent the terminus track from being used as a shortcut by other trains.
-* Since this is all controled by redstone and Create machinery, 9 chunks are permanently loaded, with an additional 3 conditionally loaded when fueling trains.
+* By dispatching trains according to a timer independent of any externalities, accumulated delays get reset, which ensures reliable and regular service.
+* The depot also includes the fuelling system, which is automatically refilled by a dedicated train parked at the industrial space under Kouyousan Castle; as well as controls to prevent the terminus track from being used as a shortcut by other trains.
+* Since this is all controlled by redstone and Create machinery, 9 chunks are permanently loaded, with an additional 3 conditionally loaded when fuelling trains.
 
 
 ## What do I do if I break a train?
@@ -37,7 +37,7 @@ Under the depot next to Kouyousan-South is a maze of redstone circuits and machi
 If you somehow cause a train to lose its auto-schedule, first verify that both friendly drivers are still alive. If they are, you can simply send the train back to the depot. Bring them to a station with a name matching `PRTS-KS depot *E`, either by driving manually, or using a non-looping auto-schedule. If one of the drivers is missing, please instead send the train to `PRTS-KS workshop West` and notify me.
 
 
-## Is this a reference to thhe Yamanote Line in Tokyo?
+## Is this a reference to the Yamanote Line in Tokyo?
 
 Yes it is. The lime green color, the fact that it's a loop service, the Inner/Outer naming convention. Inspiration is also taken from Hankyu Railways in the Osaka area (the retro look of the trains).
 
