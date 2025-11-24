@@ -1,4 +1,4 @@
-The **Green Line** is the Kiwi Cave's first rapid transit system. It is a loop service operated by PickledTripod over railway main line sections built by users drewcassidy, johnsonwax, CobaltWolf, Sofie, and John Locke; with a purpose-built section closing the gap on the north side. GrandProtectorDark provides clean, renewable kelp fuel.
+The **Green Line** is the Kiwi Cave's first rapid transit system. It is a loop service operated by PickledTripod over railway main line sections built by users **drewcassidy**, **johnsonwax**, **CobaltWolf**, **Sofie**, and **John Locke**; with a purpose-built section closing the gap on the north side. **GrandProtectorDark** provides clean, renewable kelp fuel.
 
 Trains run 24 hours per day at a frequency of 24 trains per hour in both clockwise (Inner Loop service) and counter-clockwise (Outer Loop service) directions, stopping at all 10 stations on the line. Small delays can be expected due to interaction with other trains sharing the network, but the interval between trains is rarely more than 3 minutes. They take a little over 15 minutes to run around the entire loop.
 
@@ -12,7 +12,7 @@ At a lot of stations on the line are not yet completed beyond a simple platform.
 
 ## Loop line operations
 
-The line has a "terminus" at Kouyousan-South station, where trains are put into and taken out of service from the neighbouring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south of the island platform, immediately adjacent tot he parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take a really long time to get going again, in either direction.
+The line has a "terminus" at Kouyousan-South station, where trains are put into and taken out of service from the neighbouring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south side of the island platform, immediately adjacent to the parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take any amount of time to get going again, in either direction.
 
 
 ## Why aren't there departure boards at every station?
