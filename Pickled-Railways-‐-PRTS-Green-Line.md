@@ -10,9 +10,9 @@ Trains run 24 hours per day at a frequency of 24 trains per hour in both clockwi
 At a lot of stations on the line are not yet completed beyond a simple platform. Putting this system in service took a lot of time and effort, so apologies for taking a break from it now that the infrastructure at least functions in a bare minimum state. Eventually all stations will feature proper access bridges and/or tunnels to their surroundings, proper lighting, and other amenities. The northern section of tracks will also be properly decorated, following the design established by drewcassidy and JW.
  
 
-## Do the trains keep going forever?
+## Loop line operations
 
-The line does have a terminus at Kouyousan-South station, where trains are put into and taken out of service from the neighbouring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south of the island platform, immediately adjacent tot he parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take a really long time to get going again, in either direction.
+The line has a "terminus" at Kouyousan-South station, where trains are put into and taken out of service from the neighbouring depot. Each trains runs around the loop four times before going out of service. This means that when you ride past the castle, there's a 25% chance that your train is ending its run there. They will stop on the south of the island platform, immediately adjacent tot he parking tracks. There will be a chime to notify anyone on board when you arrive, and once again after 25 seconds to warn you to get out. Please disembark and wait for the next train coming in your direction, which should take less than 4 minutes. If you stay on board, the train will park at the depot, and it could take a really long time to get going again, in either direction.
 
 
 ## Why aren't there departure boards at every station?
