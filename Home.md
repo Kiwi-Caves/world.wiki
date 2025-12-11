@@ -16,6 +16,7 @@ Minecraft 1.20.1, fabric loader
 * [Shulker+](https://modrinth.com/mod/shulker+)
 * [JEI](https://modrinth.com/mod/jei)
 * [Journeymap](https://modrinth.com/mod/journeymap)
+* [PatPat](https://modrinth.com/plugin/patpat)
 
 ### Datapacks:
 * [Kiwi Caves Datapack](https://github.com/Kiwi-Caves/kiwi_caves_datapack)
