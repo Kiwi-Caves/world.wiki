@@ -1,6 +1,6 @@
 The **Green Line** is the Kiwi Cave's first rapid transit system. It is a loop service operated by PickledTripod over railway main line sections built by users **drewcassidy**, **johnsonwax**, **CobaltWolf**, **Sofie**, and **John Locke**; with a purpose-built section closing the gap on the north side. **GrandProtectorDark** provides clean, renewable kelp fuel.
 
-Trains run 24 hours per day at a frequency of 24 trains per hour in both clockwise (Inner Loop service) and counter-clockwise (Outer Loop service) directions, stopping at all 10 stations on the line. Small delays can be expected due to interaction with other trains sharing the network, but the interval between trains is rarely more than 3 minutes. They take a little over 15 minutes to run around the entire loop.
+Trains run 24 hours per day at a frequency of 20 trains per hour in both clockwise (Inner Loop service) and counter-clockwise (Outer Loop service) directions, stopping at all 10 stations on the line. Small delays can be expected due to interaction with other trains sharing the network, but the interval between trains is rarely more than 4 minutes. They take a little over 15 minutes to run around the entire loop.
 
 <img alt="metroMap" src="https://github.com/user-attachments/assets/a1bbc83e-deb9-49cf-97e4-6adde38c2a1f" />
 
